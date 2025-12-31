@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enter Lifestyle Data | HealthSense</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="form-page">
+  <div class="container">
+    <h2>Enter Your Lifestyle Details</h2>
+    <form id="lifestyleForm" onsubmit="return showResult();">
+<label>Name</label>
+<input type="text" id="username" placeholder="Enter your name" required>
+
+<label>Gender</label>
+<div class="gender-options">
+  <label><input type="radio" name="gender" value="Male" required> Male</label>
+  <label><input type="radio" name="gender" value="Female"> Female</label>
+  <label><input type="radio" name="gender" value="Other"> Other</label>
+</div>
+
+      <label>Age</label>
+      <input type="number" placeholder="Enter your age" required>
+
+      <label>Height (cm)</label>
+      <input type="number" placeholder="Enter your height" required>
+
+      <label>Weight (kg)</label>
+      <input type="number" placeholder="Enter your weight" required>
+
+      <label>Physical Activity</label>
+      <select required>
+        <option value="">Select activity level</option>
+        <option>Low</option>
+        <option>Moderate</option>
+        <option>High</option>
+      </select>
+
+      <label>Sleep Hours</label>
+      <input type="number" placeholder="Hours of sleep per night" required>
+
+      <label>Water Intake (liters/day)</label>
+      <input type="number" placeholder="e.g. 2.5" required>
+
+      <button type="submit" class="btn">Get My Result</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
